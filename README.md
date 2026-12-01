@@ -46,6 +46,27 @@ flowchart LR
     E --> F["📍 Deteksi Kontur & Titik"]
     F --> G["✏️ Gambar Garis di Kanvas"]
 
+# 1. Clone repository & masuk ke folder proyek
+git clone [https://github.com/ELcasanova00/Open-virtual-pen-LTI-.git](https://github.com/ELcasanova00/Open-virtual-pen-LTI-.git)
+cd Open-virtual-pen-LTI-
+
+# 2. (Opsional) Buat & aktifkan virtual environment
+python -m venv venv
+# Windows:
+venv\Scripts\activate
+# Linux / macOS:
+source venv/bin/activate
+
+# 3. Install dependensi lalu jalankan skrip utama (sesuaikan nama file .py)
+pip install opencv-python numpy
+python main.py
+
+Open-virtual-pen-LTI-/
+├── main.py              # Skrip utama deteksi warna & kanvas virtual (sesuaikan nama file)
+└── README.md            # Dokumentasi proyek
+
+Dikembangkan oleh Abdullah Syamil Rasyid (@ELcasanova00) — Mahasiswa Sistem Informasi, Telkom University.
+
 
 
 
