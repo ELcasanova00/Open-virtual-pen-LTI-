@@ -4,19 +4,23 @@
   <p><strong>Menggambar di Layar Secara Real-Time dengan Deteksi Warna Biru Berbasis Computer Vision</strong></p>
 
   <p>
-    <a href="[https://github.com/ELcasanova00/Open-virtual-pen-LTI-](https://github.com/ELcasanova00/Open-virtual-pen-LTI-)">
-      <img src="[https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)" alt="Python" />
-    </a>
-    <a href="[https://opencv.org/](https://opencv.org/)">
-      <img src="[https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)" alt="OpenCV" />
-    </a>
-    <a href="[https://numpy.org/](https://numpy.org/)">
-      <img src="[https://img.shields.io/badge/NumPy-Array%20Processing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Array%20Processing-013243?style=for-the-badge&logo=numpy&logoColor=white)" alt="NumPy" />
-    </a>
-    <a href="[https://github.com/ELcasanova00/Open-virtual-pen-LTI-/issues](https://github.com/ELcasanova00/Open-virtual-pen-LTI-/issues)">
-      <img src="[https://img.shields.io/github/issues/ELcasanova00/Open-virtual-pen-LTI-?style=for-the-badge&color=00B4D8](https://img.shields.io/github/issues/ELcasanova00/Open-virtual-pen-LTI-?style=for-the-badge&color=00B4D8)" alt="Issues" />
-    </a>
+    <code>Python 3.8+</code> •
+    <code>OpenCV</code> •
+    <code>NumPy</code> •
+    <a href="https://github.com/ELcasanova00/Open-virtual-pen-LTI-/issues"><strong>Issues</strong></a>
   </p>
+
+  <p>
+    <a href="#-tentang-proyek">📖 Tentang</a> •
+    <a href="#-alur-kerja-sistem">🔄 Alur Kerja</a> •
+    <a href="#-syarat--panduan-menjalankan">⚡ Syarat & Panduan</a> •
+    <a href="#-panel-kontrol--interaksi">🎮 Kontrol</a> •
+    <a href="#-eksperimen--troubleshooting">🔬 Eksperimen & Fix</a> •
+    <a href="#-struktur-direktori">📁 Struktur</a> •
+    <a href="#-author--kontribusi">👤 Author</a>
+  </p>
+
+</div>
 
   <p>
     <a href="#-tentang-proyek">📖 Tentang</a> •
